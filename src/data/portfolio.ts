@@ -176,13 +176,13 @@ export const projects: Project[] = [
     image: "/images/weatherForecast.webp",
   },
   {
-    title: "Social Media (Ongoing)",
+    title: "Social Media",
     description:
-      "A minimal social media app built to practice authentication, real-time data, and data modeling.",
+      "A small social media app with a post feed and real-time chat using Supabase. You can log in with a username and password or with Google.",
     category: ["fullstack"],
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "Express", "Supabase", "Prisma"],
     github: "https://github.com/finmook/Social-Media.git",
-    image: "/images/SocialMedia.webp",
+    image: "/images/SocialMediaChat.webp",
   },
   {
     title: "Com Sampan",
