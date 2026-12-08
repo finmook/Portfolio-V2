@@ -117,19 +117,35 @@ export default function Projects() {
                   </Box>
                 )}
                 <CardContent sx={{ flexGrow: 1, p: 3 }}>
-                  {project.featured && (
-                    <Chip
-                      label="Featured"
-                      size="small"
-                      sx={{
-                        mb: 1.5,
-                        bgcolor: "rgba(48,224,209,0.12)",
-                        color: "secondary.main",
-                        border: "1px solid rgba(48,224,209,0.35)",
-                        fontWeight: 700,
-                        fontSize: 11,
-                      }}
-                    />
+                  {(project.featured || project.inProgress) && (
+                    <Stack direction="row" sx={{ gap: 1, mb: 1.5 }}>
+                      {project.featured && (
+                        <Chip
+                          label="Featured"
+                          size="small"
+                          sx={{
+                            bgcolor: "rgba(48,224,209,0.12)",
+                            color: "secondary.main",
+                            border: "1px solid rgba(48,224,209,0.35)",
+                            fontWeight: 700,
+                            fontSize: 11,
+                          }}
+                        />
+                      )}
+                      {project.inProgress && (
+                        <Chip
+                          label="In progress"
+                          size="small"
+                          sx={{
+                            bgcolor: "rgba(255,183,77,0.12)",
+                            color: "#FFB74D",
+                            border: "1px solid rgba(255,183,77,0.35)",
+                            fontWeight: 700,
+                            fontSize: 11,
+                          }}
+                        />
+                      )}
+                    </Stack>
                   )}
                   <Typography variant="h6" sx={{ mb: 1 }}>
                     {project.title}

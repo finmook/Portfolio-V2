@@ -101,10 +101,21 @@ export type Project = {
   github?: string;
   demo?: string;
   featured?: boolean;
+  inProgress?: boolean;
   image?: string;
 };
 
 export const projects: Project[] = [
+  {
+    title: "Digital Twin",
+    description:
+      "Rehabilitation app that turns a patient's exercise video into joint measurements. MediaPipe extracts body landmarks, and a GRU autoencoder checks the movement against healthy patterns. It estimates range of motion for the hip, knee and ankle, flags deviations as z-scores against a healthy range, and replays the movement on an interactive 3D body model with clickable muscle areas. Patients see a plain-language result and their progress; doctors get a dashboard with each patient's measurements.",
+    category: ["fullstack", "data-ai", "backend"],
+    tech: ["MediaPipe", "GRU Autoencoder", "FastAPI", "Next.js", "TypeScript", "Three.js", "SKEL"],
+    featured: true,
+    inProgress: true,
+    image: "/images/DigitalTwin.webp",
+  },
   {
     title: "Shop Reservation",
     description:
